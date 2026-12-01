@@ -81,6 +81,7 @@ function Auth() {
             title="Exam Notes"
             des=" High-yield, revision-ready exam-orinted notes."
           />
+          
           <Feature
             icon="📂"
             title="Project Notes"
